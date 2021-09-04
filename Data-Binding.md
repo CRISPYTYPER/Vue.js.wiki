@@ -4,7 +4,7 @@
 * v-bind 속성<br>
 
 ***
-###뷰 반응성
+### 뷰 반응성
 ```javascript
 <div id="app">
     {{ message }}
