@@ -32,4 +32,6 @@ v-bind 는 아이디, 클래스, 스타일 등의 **HTML 속성(attributes)값**
 ```javascript
 <p v-bind:id="idA">아이디 바인딩</p>
 ```
+추가로 v-bind: 문법을 :로 간소화 할 수 있음.<br>
+-> v-bind:id와 :id는 같은 동작을 함.
 
