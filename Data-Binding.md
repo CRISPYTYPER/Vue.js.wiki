@@ -29,5 +29,7 @@ data 속성의 message 값이 바뀌면 뷰 반응성에 의해 화면이 자동
 ***
 ### v-bind
 v-bind 는 아이디, 클래스, 스타일 등의 **HTML 속성(attributes)값**에 뷰 데이터 값을 연결할 때 사용하는 데이터 연결 방식임.<br>
-
+```javascript
+<p v-bind:id="idA">아이디 바인딩</p>
+```
 
