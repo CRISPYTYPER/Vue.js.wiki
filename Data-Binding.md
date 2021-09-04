@@ -19,5 +19,12 @@
 });
 </script>
 ```
-data 속성의 message 값이 바뀌면 뷰 반응성에 의해 화면이 자동으로 갱신됨.
+data 속성의 message 값이 바뀌면 뷰 반응성에 의해 화면이 자동으로 갱신됨.<br><br>
+만약 뷰 데이터가 변경되어도 값을 바꾸고 싶지 않다면 아래와 같이 **v-once** 속성을 사용.
+```javascript
+<div id="app" v-once>
+    {{ message }}
+</div>
+```
+
 
