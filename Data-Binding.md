@@ -4,3 +4,19 @@
 * v-bind 속성<br>
 
 ***
+```javascript
+<div id="app">
+    {{ message }}
+</div>
+
+<script>
+ new Vue({
+     el: '#app',
+     data: {
+         message: 'Hello Vue!'
+     }
+});
+</script>
+```
+data 속성의 message 값이 바뀌면 뷰 반응성에 의해 화면이 자동으로 갱신됨.
+
