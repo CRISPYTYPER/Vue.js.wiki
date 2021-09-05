@@ -9,3 +9,10 @@
 > * __vue init simple__ :최소 뷰 기능만 들어간 HTML 파일 1개 생성.<br>
 > * __vue init pwa__ : 웹팩 기반의 프로그레시브 웹 앱(PWA, Progressive Web App) 기능을 지원하는 뷰 프로젝트<br>
 
+### 뷰 CLI로 프로젝트를 구성하는 과정
+1. 뷰 CLI 설치 : npm i vue-cli -g
+2. 프로젝트 생성 : vue init webpack-simple
+3. 관련 라이브러리 설치 : npm install
+4. 프로젝트 구동 : npm run dev
+
+
